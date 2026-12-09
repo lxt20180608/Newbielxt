@@ -1,4 +1,3 @@
-# SpecialDomain
 # 自用需要直连的特殊域名
 DOMAIN-SUFFIX,911tg3rs.com
 DOMAIN-SUFFIX,amyconvert.com
@@ -51,7 +50,3 @@ DOMAIN-SUFFIX,link.springer.com
 DOMAIN-SUFFIX,onlinelibrary.wiley.com
 DOMAIN-SUFFIX,sciencedirect.com
 DOMAIN-SUFFIX,taylorfrancis.com
-IP-CIDR,183.206.0.0/15,DIRECT,no-resolve
-IP-CIDR,223.5.5.5/32,DIRECT,no-resolve
-IP-CIDR,27.36.0.0/14,DIRECT,no-resolve
-IP-CIDR,183.238.66.0/24,DIRECT,no-resolve
