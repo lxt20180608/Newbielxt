@@ -1,52 +1,28 @@
-# 自用需要直连的特殊域名
-DOMAIN-SUFFIX,911tg3rs.com
-DOMAIN-SUFFIX,amyconvert.com
-DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,ieeexplore.ieee.org
-DOMAIN-SUFFIX,alexlenail.me
-DOMAIN-SUFFIX,nyjvbs.xyz
+# > 防风控云厂商
 DOMAIN-SUFFIX,hetzner.com
 DOMAIN-SUFFIX,hetzner.cloud
 DOMAIN-SUFFIX,hetzner.company
-DOMAIN-SUFFIX,speedtest.cn
-DOMAIN-SUFFIX,1ove.club
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oraclecloud.com
-DOMAIN-SUFFIX,oracleinfinity.io
-DOMAIN-SUFFIX,loverun.app
-DOMAIN-SUFFIX,nite07.com
-DOMAIN-KEYWORD,hi1bert.top
-DOMAIN-KEYWORD,yuheng
-DOMAIN-KEYWORD,yqc-premium
-DOMAIN-SUFFIX,niceduck.io
-DOMAIN-SUFFIX,dnsany.com
-DOMAIN-SUFFIX,cmvideo.cn
-DOMAIN-SUFFIX,chinamobile.com
-DOMAIN-SUFFIX,mobaibox.com
-DOMAIN-SUFFIX,gitv.tv
-DOMAIN-SUFFIX,cctv.cn
-DOMAIN-SUFFIX,yangshipin.cn
-DOMAIN-SUFFIX,gcable.cn
-DOMAIN-SUFFIX,edge.1molchuan.top
+
+# > 组网 / 系统定位 / 智能家居
+# Apple 定位
 DOMAIN-SUFFIX,ls.apple.com
-# 智能家居
+# 小立管家
 DOMAIN-SUFFIX,dui.ai
-# 学术域名
-DOMAIN-SUFFIX,sciencedirectassets.com
-DOMAIN-SUFFIX,readspeaker.com
-DOMAIN-SUFFIX,webofknowledge.com
-DOMAIN-KEYWORD,pubmed
-DOMAIN-KEYWORD,springer
-DOMAIN-KEYWORD,ieee
-DOMAIN-KEYWORD,elsevier
-DOMAIN-KEYWORD,sciencedirect
-DOMAIN-KEYWORD,nature
-DOMAIN-KEYWORD,tandfonline
+# Tailscale
+DOMAIN-SUFFIX,tailscale.com
+
+# > 学术期刊
+DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,elsevier.com
-DOMAIN-SUFFIX,edu.cn
-DOMAIN-SUFFIX,webofscience.com
-DOMAIN-SUFFIX,tandfonline.com
-DOMAIN-SUFFIX,link.springer.com
-DOMAIN-SUFFIX,onlinelibrary.wiley.com
 DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,sciencedirectassets.com
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,nature.com
+DOMAIN-SUFFIX,tandfonline.com
 DOMAIN-SUFFIX,taylorfrancis.com
+DOMAIN-SUFFIX,onlinelibrary.wiley.com
+DOMAIN-SUFFIX,webofscience.com
+DOMAIN-SUFFIX,ncbi.nlm.nih.gov
